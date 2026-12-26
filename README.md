@@ -124,8 +124,8 @@ as it grows.
 | Work | Status | Notes |
 |------|--------|-------|
 | **Tractatus Sociologicus-Ontologicus** | In progress (plain text) | See above; updated as it grows. |
-| **The nature of God and religious knowledge** | Planned | An essay on what can be known of God, what "religious knowledge" amounts to, and how claims about the divine could be grounded or contested. |
-| **The nature of logic** | Planned | An essay on what logic is and what kind of thing its laws are — echoing the questions about logic as a social practice raised in the *Tractatus*. |
+| ***Deus Carnis*** — The nature of God and religious knowledge | Planned | An essay on what can be known of God, what "religious knowledge" amounts to, and how claims about the divine could be grounded or contested. |
+| ***Natura Logicae*** — The nature of logic | Planned | An essay on what logic is and what kind of thing its laws are — echoing the questions about logic as a social practice raised in the *Tractatus*. |
 
 ---
 
