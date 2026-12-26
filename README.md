@@ -34,6 +34,7 @@ Marks are percentages on the standard UK scale used at Sheffield:
 | [`goffmanian-consumerism.pdf`](goffmanian-consumerism.pdf) | Consumerism as dramaturgy | Veblen and Bourdieu read through Goffman | ~1,400 words | Essay | 76 |
 | [`digital-detoxes.pdf`](digital-detoxes.pdf) | A study in digital detoxes | Goffman, Simmel, platform capitalism | ~1,000 words | Essay (SCS3046) | 68 |
 | [`tractatus-sociologicus-ontologicus%20%28unfinished%29`](tractatus-sociologicus-ontologicus%20%28unfinished%29) | Tractatus Sociologicus-Ontologicus | Social ontology, language, logic | ~5,000 words and growing | Work in progress (plain text) | — |
+| [`deus-carnis%20%28unfinished%29`](deus-carnis%20%28unfinished%29) | Deus Carnis | God, religious language, religious knowledge | ~160 words and growing | Work in progress (plain text) | — |
 
 Lengths are approximate body word counts (reference lists excluded).
 
@@ -117,6 +118,13 @@ checklist-like prose of Wittgenstein's *Tractatus*: numbered propositions on soc
 ontology, language, knowing, truth and logic. Kept as plain text so it can be added to
 as it grows.
 
+### (WIP) Deus Carnis — `deus-carnis (unfinished)`
+A work in progress on the nature of God and religious knowledge, in numbered
+propositions: the terror of the divine, the gap between what we can feel and what we can
+express as the central problem of religious language, religion as mythological
+construction, and the temptation to take false comfort in the Divine. Kept as plain text
+so it can be added to as it grows.
+
 ---
 
 ## In progress and planned
@@ -124,7 +132,7 @@ as it grows.
 | Work | Status | Notes |
 |------|--------|-------|
 | **Tractatus Sociologicus-Ontologicus** | In progress (plain text) | See above; updated as it grows. |
-| ***Deus Carnis*** — The nature of God and religious knowledge | Planned | An essay on what can be known of God, what "religious knowledge" amounts to, and how claims about the divine could be grounded or contested. |
+| ***Deus Carnis*** — The nature of God and religious knowledge | In progress (plain text) | Nine propositions so far; see above. |
 | ***Natura Logicae*** — The nature of logic | Planned | An essay on what logic is and what kind of thing its laws are — echoing the questions about logic as a social practice raised in the *Tractatus*. |
 
 ---
