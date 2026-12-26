@@ -118,7 +118,7 @@ checklist-like prose of Wittgenstein's *Tractatus*: numbered propositions on soc
 ontology, language, knowing, truth and logic. Kept as plain text so it can be added to
 as it grows.
 
-### (WIP) Deus Carnis — `deus-carnis (unfinished)`
+### (WIP) Deus Carnis (God of the Flesh) — `deus-carnis (unfinished)`
 A work in progress on the nature of God and religious knowledge, in numbered
 propositions: the terror of the divine, the gap between what we can feel and what we can
 express as the central problem of religious language, religion as mythological
@@ -132,7 +132,7 @@ so it can be added to as it grows.
 | Work | Status | Notes |
 |------|--------|-------|
 | **Tractatus Sociologicus-Ontologicus** | In progress (plain text) | See above; updated as it grows. |
-| ***Deus Carnis*** — The nature of God and religious knowledge | In progress (plain text) | Nine propositions so far; see above. |
+| ***Deus Carnis/God of the Flesh*** — The nature of God and religious knowledge | In progress (plain text) |  see above. |
 | ***Natura Logicae*** — The nature of logic | Planned | An essay on what logic is and what kind of thing its laws are — echoing the questions about logic as a social practice raised in the *Tractatus*. |
 
 ---
