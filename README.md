@@ -34,7 +34,7 @@ Marks are percentages on the standard UK scale used at Sheffield:
 | [`goffmanian-consumerism.pdf`](goffmanian-consumerism.pdf) | Consumerism as dramaturgy | Veblen and Bourdieu read through Goffman | ~1,400 words | Essay | 76 |
 | [`digital-detoxes.pdf`](digital-detoxes.pdf) | A study in digital detoxes | Goffman, Simmel, platform capitalism | ~1,000 words | Essay (SCS3046) | 68 |
 | [`tractatus-sociologicus-ontologicus%20%28unfinished%29`](tractatus-sociologicus-ontologicus%20%28unfinished%29) | Tractatus Sociologicus-Ontologicus | Social ontology, language, logic | ~5,000 words and growing | Work in progress (plain text) | — |
-| [`deus-carnis%20%28unfinished%29`](deus-carnis%20%28unfinished%29) | Deus Carnis | God, religious language, religious knowledge | ~160 words and growing | Work in progress (plain text) | — |
+| [`deus-carnis%20%28unfinished%29`](deus-carnis%20%28unfinished%29) | Deus Carnis | God, religious language, religious knowledge | ~200 words and growing | Work in progress (plain text) | — |
 
 Lengths are approximate body word counts (reference lists excluded).
 
